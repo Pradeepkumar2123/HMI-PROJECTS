@@ -1,0 +1,28 @@
+IF {Link2}1@Y0 == ON
+$0=$0+1
+ENDIF
+
+IF $0 == 5
+$0=0
+ENDIF
+
+IF {Link2}1@Y1 == ON
+$1=$1+1
+ELSE
+$1=0
+ENDIF
+
+IF $1 == 5
+$1=0
+ENDIF
+
+IF {Link2}1@Y2 == ON
+$2=$2+1
+ELSE
+$2=0
+ENDIF
+
+IF $2 == 5
+$2=0
+ENDIF
+

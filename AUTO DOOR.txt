@@ -1,0 +1,24 @@
+IF {Link2}1@Y0 == ON
+$2=$2-5
+$5=$5+5
+ENDIF
+
+IF $5==670
+BITON ({Link2}1@X1)
+BITON ({Link2}1@X2)
+ELSE
+BITOFF ({Link2}1@X1)
+BITOFF ({Link2}1@X2)
+ENDIF
+
+IF {Link2}1@Y1 == ON
+$2=$2+5
+$5=$5-5
+ENDIF
+
+IF $5==515
+BITON ({Link2}1@X3)
+ELSE
+BITOFF ({Link2}1@X3)
+ENDIF
+

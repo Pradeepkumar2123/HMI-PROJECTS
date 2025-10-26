@@ -1,0 +1,44 @@
+IF {Link2}1@Y0 == ON
+$0=$0+1
+ENDIF
+
+
+IF $0 >= 50
+BITON ({Link2}1@X2)
+else
+BITOFF ({Link2}1@X2)
+ENDIF
+
+IF {Link2}1@Y1 == ON
+$0=$0+1
+ENDIF
+
+IF $0 == 100
+BITON ({Link2}1@X3)
+ELSE 
+BITOFF ({Link2}1@X3)
+ENDIF
+
+IF {Link2}1@Y2 == ON
+$1=$1+1
+ENDIF
+
+IF $1 == 7
+$1=0
+ENDIF
+
+
+IF {Link2}1@Y4 == ON
+$0=$0-1
+ENDIF
+
+if $0 > 100
+
+BITOFF ({Link2}1@X1)
+$0=0
+ENDIF
+
+
+
+
+

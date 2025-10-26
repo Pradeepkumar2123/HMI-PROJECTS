@@ -1,0 +1,8 @@
+IF {Link2}1@Y0 == ON
+$0=$0+1
+ENDIF 
+
+IF $0==90
+BITON ({Link2}1@X4)
+ENDIF
+
